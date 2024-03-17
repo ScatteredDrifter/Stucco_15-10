@@ -4,21 +4,18 @@ orthogonal **TKL** that comes in either **5** or **4** row design.
 
 
 ## current status:
-An internal GB was started and fulfilled by **Technofrikus**. 
-They also designed a case for this pcb which they offer to print. 
 
-**Besides there are some issues:**
+> A small groupbuy ran to provide this pcb/keyboard to a small group of people - also to have prototypes to test.
+> It was organized by **Technofrikus**
+> They also designed a case for this pcb which they offer to print. 
 
-- stabilizier orientation wrong for bottom row ( row5 )
-- breaking of the lower row disables the two middle switches in row4 ( because I made a mistake for connecting the diodes accordingly)
-- **this should be fixed afaik**
-
+- previously mentioned issues were fixed in the newest revision of this pcb. Yet they are **untested** as of now.
 
 ## Features: 
 
-- built upon **rp2040**
+- mcu:**rp2040**
 - VIAL and QMK support ( technically ZMK possible too, yet not planned)
-- GPIO-pinouts for additional features 
+- GPIO-pinouts for additional features provided
 
 ## Layout:
 
